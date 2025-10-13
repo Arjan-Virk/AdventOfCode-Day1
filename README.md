@@ -15,7 +15,7 @@ This project contains a solution for Advent of Code 2023 Day 1, deployed as an A
 Run the script with Python:
 
 ```bash
-python lamba.py
+python lambda.py
 ```
 
 You will see the sum of calibration values for the test input and results of extra test cases.
