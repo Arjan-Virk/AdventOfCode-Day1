@@ -7,7 +7,7 @@ resource "aws_s3_bucket" "lambda_bucket" {
   bucket = var.bucket_name
   
   tags = {
-    Name        = "Advent of Code Lambda Bucket-1"
+    Name        = "Advent of Code Lambda Bucket-2"
     Environment = "dev"
   }
 }
@@ -40,7 +40,7 @@ resource "aws_s3_object" "lambda_code" {
 
 # IAM role for Lambda execution
 resource "aws_iam_role" "lambda_exec" {
-  name = "advent-of-code-lambda-role-1"
+  name = "advent-of-code-lambda-role-2"
 
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
@@ -86,6 +86,6 @@ resource "aws_lambda_function" "advent_code_lambda" {
 
 # CloudWatch Log Group
 resource "aws_cloudwatch_log_group" "lambda_logs" {
-  name              = "/aws/lambda/AdventOfCodeDay1-1"
+  name              = "/aws/lambda/AdventOfCodeDay1-2"
   retention_in_days = 14
 }
