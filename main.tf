@@ -1,3 +1,11 @@
+terraform {
+  backend "s3" {
+    bucket = "advent-of-code-lambda-bucket-unique-12345"
+    key    = "terraform/state"
+    region = "eu-west-2"
+  }
+}
+
 provider "aws" {
   region = var.aws_region
 }
